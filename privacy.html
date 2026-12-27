@@ -4,7 +4,7 @@
 <style>body{font-family:-apple-system,system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#252320;background:#f8f6f2}a{color:#ab2118}</style>
 </head><body>
 <h1>BibPocket Privacy Policy</h1>
-<p><em>Last updated 24 December 2026.</em></p>
+<p><em>Last updated 27 December 2026.</em></p>
 <h2>The short version</h2>
 <p>BibPocket collects no data. There is no account, no analytics,
 no advertising, no tracking, and no BibPocket server. Your
@@ -15,7 +15,11 @@ or in a location you pick (such as iCloud Drive via Files).</p>
 identifier you entered or scanned, the app sends that identifier
 (a DOI, arXiv ID or ISBN) to the corresponding public service:
 Crossref (api.crossref.org), arXiv (export.arxiv.org) or Open
-Library (openlibrary.org). Those services receive the identifier
+Library (openlibrary.org); if Open Library has no record for
+an ISBN, that ISBN is then tried against LIBRIS
+(libris.kb.se, the Swedish national catalogue), Crossref and
+Google Books (www.googleapis.com), in that order, until one
+has a record. Those services receive the identifier
 and standard connection information (such as your IP address)
 under their own privacy policies. Nothing else is sent — never
 your library, never your entries.</p>
